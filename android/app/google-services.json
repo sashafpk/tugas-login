@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "953755436554",
+    "project_id": "tugasfirebase-abbf3",
+    "storage_bucket": "tugasfirebase-abbf3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:953755436554:android:87b436e6fd9505d10781f3",
+        "android_client_info": {
+          "package_name": "com.tugasfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAq0V_vNZle8c_cg0vWDIaWptg6yhC64VY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
